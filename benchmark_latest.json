@@ -22,7 +22,7 @@
      "source": "Yahoo",
      "what": "close + distributions",
      "from": "2009-01-02",
-     "to": "2026-12-02"
+     "to": "2026-12-03"
     }
    ],
    "coverage": {
@@ -122,7 +122,7 @@
      "source": "Yahoo",
      "what": "close + distributions",
      "from": "2009-01-02",
-     "to": "2026-12-02"
+     "to": "2026-12-03"
     }
    ],
    "coverage": {
@@ -333,7 +333,7 @@
      "source": "Yahoo",
      "what": "close + distributions",
      "from": "2009-01-02",
-     "to": "2026-12-02"
+     "to": "2026-12-03"
     }
    ],
    "coverage": {
@@ -344,9 +344,9 @@
     "provisional_days": null
    },
    "provisional_points": 0,
-   "value": 16631.5,
+   "value": 16631.46,
    "prev": 16635.78,
-   "change": -4.28,
+   "change": -4.32,
    "pct": -0.03,
    "asof": "2026-12-02",
    "history": [
@@ -389,15 +389,15 @@
     16393.86,
     16500.53,
     16635.78,
-    16631.5
+    16631.46
    ],
    "hist_from": "2026-10-07",
    "hist_to": "2026-12-02",
-   "chg_1d": -4.28,
+   "chg_1d": -4.32,
    "pct_1d": -0.03,
-   "chg_mtd": 130.97,
+   "chg_mtd": 130.93,
    "pct_mtd": 0.79,
-   "chg_ytd": 1411.05,
+   "chg_ytd": 1411.01,
    "pct_ytd": 9.27,
    "delta": "pct",
    "name": "S&P 500 Total Return Index \u2014 published total-return index level, passed through",
