@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T01:40:41Z",
+ "generated_at": "2026-12-10T02:01:04Z",
  "key_figures": [
   {
    "id": "IL_CORP_SPREAD",
@@ -2160,10 +2160,10 @@
      "detail": "",
      "block": "",
      "status": "ok",
-     "value": 87.37,
+     "value": 87.14,
      "prev": 90.75,
-     "change": -3.38,
-     "pct": -3.72,
+     "change": -3.61,
+     "pct": -3.98,
      "asof": "2026-12-10",
      "history": [
       106.06,
@@ -2205,14 +2205,14 @@
       91.63,
       89.89,
       90.75,
-      87.37
+      87.14
      ],
-     "chg_1d": -3.38,
-     "pct_1d": -3.72,
-     "chg_mtd": -8.29,
-     "pct_mtd": -8.67,
-     "chg_ytd": 26.52,
-     "pct_ytd": 43.58,
+     "chg_1d": -3.61,
+     "pct_1d": -3.98,
+     "chg_mtd": -8.52,
+     "pct_mtd": -8.91,
+     "chg_ytd": 26.29,
+     "pct_ytd": 43.2,
      "hist_from": "2026-10-14",
      "hist_to": "2026-12-10",
      "delta": "pct",
@@ -2233,10 +2233,10 @@
      "detail": "",
      "block": "",
      "status": "ok",
-     "value": 286.0,
+     "value": 285.0,
      "prev": 297.0,
-     "change": -11.0,
-     "pct": -3.72,
+     "change": -12.0,
+     "pct": -3.98,
      "asof": "2026-12-10",
      "history": [
       326.0,
@@ -2278,14 +2278,14 @@
       302.0,
       296.0,
       297.0,
-      286.0
+      285.0
      ],
-     "chg_1d": -11.0,
-     "pct_1d": -3.72,
+     "chg_1d": -12.0,
+     "pct_1d": -3.98,
      "chg_mtd": -32.0,
-     "pct_mtd": -9.93,
-     "chg_ytd": 92.0,
-     "pct_ytd": 47.14,
+     "pct_mtd": -10.17,
+     "chg_ytd": 91.0,
+     "pct_ytd": 46.75,
      "hist_from": "2026-10-14",
      "hist_to": "2026-12-10",
      "delta": "pct",
@@ -3474,7 +3474,7 @@
      "note": "Institutional investors' exposure to foreign exchange including NIS/FX derivatives, % of total assets (BoI mosadiyim_l1e, monthly since 2002; some 2024 observations are withheld by the BoI pending a reporter correction and show as gaps)",
      "link": "https://boi.org.il/boi_files/Statistics/mosadiyim_l1e.xlsx",
      "link_label": "BoI file",
-     "detail": "source updated 2026-10 \u00b7 next check 2026-11-10",
+     "detail": "source updated 2026-10 \u00b7 next check 2027-01-12",
      "block": "",
      "status": "ok",
      "value": 20.3,
@@ -3546,7 +3546,7 @@
      "note": "Institutional investors' exposure to foreign assets, % of total assets (BoI mosadiyim_l2e, monthly since 2002)",
      "link": "https://boi.org.il/boi_files/Statistics/mosadiyim_l2e.xlsx",
      "link_label": "BoI file",
-     "detail": "source updated 2026-10 \u00b7 next check 2026-11-10",
+     "detail": "source updated 2026-10 \u00b7 next check 2027-01-12",
      "block": "",
      "status": "ok",
      "value": 43.1,
@@ -3618,7 +3618,7 @@
      "note": "Tradable Israeli shares as % of the seven institutional investor types' assets, asset-weighted (mutual funds excluded), from the BoI asset-portfolio file shce28 (monthly per-year sheets since 2001). Share-index ETNs are NOT included \u2014 they track foreign indices too \u2014 and ride the export as their own column",
      "link": "https://boi.org.il/boi_files/Statistics/shce28_e.xls",
      "link_label": "BoI file",
-     "detail": "\u039412m +1.0pp \u00b7 source updated 2026-10 \u00b7 next check 2026-11-10",
+     "detail": "\u039412m +1.0pp \u00b7 source updated 2026-10 \u00b7 next check 2027-01-12",
      "block": "",
      "status": "ok",
      "value": 11.8,
@@ -3822,7 +3822,7 @@
      "note": "Insurance + pension + provident holdings of tradable government bonds, NIS bn (distribution-of-holders file; Old Report percentages x market value before the Jan 2020 splice)",
      "link": "https://boi.org.il/boi_files/Statistics/distribution_govbond_site_e.xlsx",
      "link_label": "BoI file",
-     "detail": "source updated 2026-09 \u00b7 next check 2026-11-15",
+     "detail": "source updated 2026-09 \u00b7 next check 2026-12-20",
      "block": "",
      "status": "ok",
      "value": 364.0,
@@ -3895,7 +3895,7 @@
      "note": "Insurance + pension + provident holdings of tradable corporate bonds, NIS bn (Old Report basis before the Jan 2020 splice is ~3-10% narrower \u2014 a basis break, see the guide)",
      "link": "https://boi.org.il/boi_files/Statistics/distribution_cobond_site_e.xlsx",
      "link_label": "BoI file",
-     "detail": "source updated 2026-09 \u00b7 next check 2026-11-15",
+     "detail": "source updated 2026-09 \u00b7 next check 2026-12-20",
      "block": "",
      "status": "ok",
      "value": 224.0,
@@ -4114,7 +4114,7 @@
      "note": "Mutual funds' share of tradable corporate bonds, % of market value (the numeric series; the display adds the government share). From 2020-01 this is the New Report's MMF + non-MMF investment-fund sectors; before it, the Old Report's Mutual funds column (spliced; the Oct-2018 ETN->ETF reform moved tracker holdings into the column \u2014 basis notes in the guide)",
      "link": "https://boi.org.il/boi_files/Statistics/distribution_cobond_site_e.xlsx",
      "link_label": "BoI files",
-     "detail": "corp \u00b7 gov \u00b7 \u039412m +2.7pp \u00b7 source updated 2026-09 \u00b7 next check 2026-11-15",
+     "detail": "corp \u00b7 gov \u00b7 \u039412m +2.7pp \u00b7 source updated 2026-09 \u00b7 next check 2026-12-20",
      "block": "",
      "status": "ok",
      "value": 47.7,
@@ -4187,7 +4187,7 @@
      "note": "AUM of index-tracking vehicles (ETFs + open tracking funds) whose ISA investment-policy CLASSIFICATION is Israeli corporate bonds, as % of the BoI tradable corporate bond market value of the SAME month. Classification is not exact holdings: such trackers also hold some government bonds and cash, and general-bond trackers hold corporate paper that is not counted here. MANUAL (data/manual_fund_holders.csv), seeded from the ISA annual funds report; no machine-readable source splits active vs tracking (probe rounds 31-34)",
      "link": "https://www.isa.gov.il/",
      "link_label": "ISA",
-     "detail": "all funds 40.4% same month \u00b7 source updated 2024-12 \u00b7 next check 2026-11-20",
+     "detail": "all funds 40.4% same month \u00b7 source updated 2024-12 \u00b7 next check 2027-01-20",
      "block": "",
      "status": "ok",
      "value": 11.5,
@@ -4252,7 +4252,7 @@
      "note": "Institutions (insurance + pension + provident) plus mutual funds as a share of tradable corporate bond market value, both legs from the same BoI holders file so the sum is on one basis (ISA figures differ by universe and ETF treatment \u2014 see the guide); components on the display. The legs differ in kind: institutions are rule-bound mandates, money market funds are rule-bound by maturity and liquidity limits with daily-redeeming investors, and the other investment funds are mostly active (ETFs included)",
      "link": "https://boi.org.il/boi_files/Statistics/distribution_cobond_site_e.xlsx",
      "link_label": "BoI files",
-     "detail": "inst \u00b7 funds \u00b7 \u039412m +0.8pp \u00b7 source updated 2026-09 \u00b7 next check 2026-11-15",
+     "detail": "inst \u00b7 funds \u00b7 \u039412m +0.8pp \u00b7 source updated 2026-09 \u00b7 next check 2026-12-20",
      "block": "",
      "status": "ok",
      "value": 81.2,
@@ -4471,7 +4471,7 @@
      "note": "Gross tradable bond issuance by the nonfinancial business sector, NIS bn per quarter \u2014 typed into data/manual_issuance.csv from the BoI quarterly Debt Developments release (no Series Database equivalent; OZAR_90_M failed the reconciliation gate: it is government ministries expenditure)",
      "link": "https://boi.org.il/en/communication-and-publications/press-releases/",
      "link_label": "BoI release",
-     "detail": "source updated 2026-Q2 \u00b7 next check 2026-11-30",
+     "detail": "source updated 2026-Q2 \u00b7 next check 2026-12-21",
      "block": "",
      "status": "ok",
      "value": 33.0,
@@ -5844,10 +5844,10 @@
      "detail": "",
      "block": "",
      "status": "ok",
-     "value": 104.64,
+     "value": 104.57,
      "prev": 104.74,
-     "change": -0.1,
-     "pct": -0.09,
+     "change": -0.17,
+     "pct": -0.16,
      "asof": "2026-12-10",
      "history": [
       102.55,
@@ -5889,14 +5889,14 @@
       104.9,
       104.64,
       104.74,
-      104.64
+      104.57
      ],
-     "chg_1d": -0.1,
-     "pct_1d": -0.09,
-     "chg_mtd": 0.25,
-     "pct_mtd": 0.24,
-     "chg_ytd": 6.36,
-     "pct_ytd": 6.47,
+     "chg_1d": -0.17,
+     "pct_1d": -0.16,
+     "chg_mtd": 0.18,
+     "pct_mtd": 0.18,
+     "chg_ytd": 6.29,
+     "pct_ytd": 6.41,
      "hist_from": "2026-10-14",
      "hist_to": "2026-12-10",
      "delta": "pct"
@@ -5916,10 +5916,10 @@
      "detail": "",
      "block": "",
      "status": "ok",
-     "value": 81.47,
+     "value": 81.35,
      "prev": 82.29,
-     "change": -0.82,
-     "pct": -1.0,
+     "change": -0.94,
+     "pct": -1.14,
      "asof": "2026-12-10",
      "history": [
       95.09,
@@ -5961,14 +5961,14 @@
       83.15,
       81.59,
       82.29,
-      81.47
+      81.35
      ],
-     "chg_1d": -0.82,
-     "pct_1d": -1.0,
-     "chg_mtd": -0.93,
-     "pct_mtd": -1.13,
-     "chg_ytd": 24.05,
-     "pct_ytd": 41.88,
+     "chg_1d": -0.94,
+     "pct_1d": -1.14,
+     "chg_mtd": -1.05,
+     "pct_mtd": -1.27,
+     "chg_ytd": 23.93,
+     "pct_ytd": 41.68,
      "hist_from": "2026-10-14",
      "hist_to": "2026-12-10",
      "delta": "pct"
@@ -6583,41 +6583,5 @@
    ]
   }
  ],
- "due_updates": [
-  {
-   "source": "Institutional FX exposure (mosadiyim_l1e)",
-   "link": "https://boi.org.il/boi_files/Statistics/mosadiyim_l1e.xlsx",
-   "next_check": "2026-11-10"
-  },
-  {
-   "source": "Institutional foreign-asset exposure (mosadiyim_l2e)",
-   "link": "https://boi.org.il/boi_files/Statistics/mosadiyim_l2e.xlsx",
-   "next_check": "2026-11-10"
-  },
-  {
-   "source": "Bond holders - government (distribution_govbond)",
-   "link": "https://boi.org.il/boi_files/Statistics/distribution_govbond_site_e.xlsx",
-   "next_check": "2026-11-15"
-  },
-  {
-   "source": "Bond holders - corporate (distribution_cobond)",
-   "link": "https://boi.org.il/boi_files/Statistics/distribution_cobond_site_e.xlsx",
-   "next_check": "2026-11-15"
-  },
-  {
-   "source": "shce28 asset portfolio (institutional composition)",
-   "link": "https://boi.org.il/boi_files/Statistics/shce28_e.xls",
-   "next_check": "2026-11-10"
-  },
-  {
-   "source": "ISA fund review (index-tracking split)",
-   "link": "https://www.isa.gov.il/",
-   "next_check": "2026-11-20"
-  },
-  {
-   "source": "TASE index tracking assets (Tel Bond products)",
-   "link": "https://market.tase.co.il/en/market_data/index/709/tracking_products",
-   "next_check": "2026-11-10"
-  }
- ]
+ "due_updates": []
 }

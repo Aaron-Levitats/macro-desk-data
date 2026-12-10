@@ -1,10 +1,10 @@
 source,next_check,link
-Institutional FX exposure (mosadiyim_l1e),2026-11-10,https://boi.org.il/boi_files/Statistics/mosadiyim_l1e.xlsx
-Institutional foreign-asset exposure (mosadiyim_l2e),2026-11-10,https://boi.org.il/boi_files/Statistics/mosadiyim_l2e.xlsx
-Bond holders - government (distribution_govbond),2026-11-15,https://boi.org.il/boi_files/Statistics/distribution_govbond_site_e.xlsx
-Bond holders - corporate (distribution_cobond),2026-11-15,https://boi.org.il/boi_files/Statistics/distribution_cobond_site_e.xlsx
-Business-sector issuance (BoI debt developments press release),2026-11-30,https://boi.org.il/en/communication-and-publications/press-releases/
+Institutional FX exposure (mosadiyim_l1e),2027-01-12,https://boi.org.il/boi_files/Statistics/mosadiyim_l1e.xlsx
+Institutional foreign-asset exposure (mosadiyim_l2e),2027-01-12,https://boi.org.il/boi_files/Statistics/mosadiyim_l2e.xlsx
+Bond holders - government (distribution_govbond),2026-12-20,https://boi.org.il/boi_files/Statistics/distribution_govbond_site_e.xlsx
+Bond holders - corporate (distribution_cobond),2026-12-20,https://boi.org.il/boi_files/Statistics/distribution_cobond_site_e.xlsx
+Business-sector issuance (BoI debt developments press release),2026-12-21,https://boi.org.il/en/communication-and-publications/press-releases/
 Government borrowing (Accountant General annual debt report),2027-04-30,https://www.gov.il/BlobFolder/dynamiccollectorresultitem/annual-debt-report-2025/en/files-eng_Annual-Debt-Reports_annual-debt-report-2025-accessible-version-en.pdf
-shce28 asset portfolio (institutional composition),2026-11-10,https://boi.org.il/boi_files/Statistics/shce28_e.xls
-ISA fund review (index-tracking split),2026-11-20,https://www.isa.gov.il/
-TASE index tracking assets (Tel Bond products),2026-11-10,https://market.tase.co.il/en/market_data/index/709/tracking_products
+shce28 asset portfolio (institutional composition),2027-01-12,https://boi.org.il/boi_files/Statistics/shce28_e.xls
+ISA fund review (index-tracking split),2027-01-20,https://www.isa.gov.il/
+TASE index tracking assets (Tel Bond products),2027-01-12,https://market.tase.co.il/en/market_data/index/709/tracking_products
