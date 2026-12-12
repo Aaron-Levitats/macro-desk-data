@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "validation_start": "2023-02-01",
  "status": "ok",
  "tickers": {
@@ -9,7 +9,7 @@
    "label": "BND",
    "status": "ok",
    "basis": "total_return",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "basis_source": null,
    "sources": [
     {
@@ -22,7 +22,7 @@
    "sponsor": null,
    "coverage": {
     "official_source": "Yahoo",
-    "official_through": "2026-12-10",
+    "official_through": "2026-12-11",
     "provisional_source": null,
     "provisional_from": null,
     "provisional_days": null
@@ -37,7 +37,7 @@
      {
       "month": "2012-11",
       "ours_pct": 0.2696,
-      "yahoo_pct": 0.0588,
+      "yahoo_pct": 0.0589,
       "diff_bp": 21.08,
       "reason": "a distribution override applies in this month \u2014 we corrected Yahoo here on purpose"
      },
@@ -91,7 +91,7 @@
    "label": "AGG",
    "status": "ok",
    "basis": "total_return",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "basis_source": null,
    "sources": [
     {
@@ -104,7 +104,7 @@
    "sponsor": null,
    "coverage": {
     "official_source": "Yahoo",
-    "official_through": "2026-12-10",
+    "official_through": "2026-12-11",
     "provisional_source": null,
     "provisional_from": null,
     "provisional_days": null
@@ -119,8 +119,8 @@
      {
       "month": "2018-11",
       "ours_pct": 0.5238,
-      "yahoo_pct": 0.7716,
-      "diff_bp": -24.78,
+      "yahoo_pct": 0.7715,
+      "diff_bp": -24.77,
       "reason": "a distribution override applies in this month \u2014 we corrected Yahoo here on purpose"
      }
     ],
@@ -145,7 +145,7 @@
    "label": "PIMIX",
    "status": "ok",
    "basis": "total_return",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "basis_source": null,
    "sources": [
     {
@@ -162,7 +162,7 @@
      "source": "Yahoo",
      "what": "close + distributions",
      "from": "2026-12-10",
-     "to": "2026-12-10"
+     "to": "2026-12-11"
     }
    ],
    "sponsor": {
@@ -220,7 +220,7 @@
       "month": "2011-10",
       "ours_pct": 0.5665,
       "yahoo_pct": 0.5984,
-      "diff_bp": -3.18,
+      "diff_bp": -3.19,
       "reason": "built from PIMCO's published NAV and distributions \u2014 Yahoo differs here, and the sponsor record is the reference (scored by Check B)"
      },
      {
@@ -247,8 +247,8 @@
      {
       "month": "2013-09",
       "ours_pct": 1.781,
-      "yahoo_pct": 1.8123,
-      "diff_bp": -3.13,
+      "yahoo_pct": 1.8122,
+      "diff_bp": -3.12,
       "reason": "built from PIMCO's published NAV and distributions \u2014 Yahoo differs here, and the sponsor record is the reference (scored by Check B)"
      },
      {
@@ -268,8 +268,8 @@
      {
       "month": "2017-01",
       "ours_pct": 0.8748,
-      "yahoo_pct": 0.9652,
-      "diff_bp": -9.04,
+      "yahoo_pct": 0.9653,
+      "diff_bp": -9.05,
       "reason": "built from PIMCO's published NAV and distributions \u2014 Yahoo differs here, and the sponsor record is the reference (scored by Check B)"
      },
      {
@@ -290,7 +290,7 @@
       "month": "2024-05",
       "ours_pct": 1.7857,
       "yahoo_pct": 1.5955,
-      "diff_bp": 19.03,
+      "diff_bp": 19.02,
       "reason": "built from PIMCO's published NAV and distributions \u2014 Yahoo differs here, and the sponsor record is the reference (scored by Check B)"
      },
      {
@@ -336,7 +336,7 @@
    "label": "S&P 500 total return",
    "status": "ok",
    "basis": "total_return",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "basis_source": {
     "provider": "S&P Dow Jones Indices",
     "document": "S&P 500 Total Return index (published TR level)",
@@ -355,7 +355,7 @@
    "sponsor": null,
    "coverage": {
     "official_source": "Yahoo",
-    "official_through": "2026-12-10",
+    "official_through": "2026-12-11",
     "provisional_source": null,
     "provisional_from": null,
     "provisional_days": null
@@ -388,7 +388,7 @@
    "label": "TA-125",
    "status": "ok",
    "basis": "gross_total_return",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "basis_source": {
     "provider": "TASE",
     "document": "TASE Ltd, Board of Directors' explanations, interim report for the period ended June 30, 2025 (footnote to the index returns table)",
@@ -537,7 +537,7 @@
    "label": "Tel Bond 60",
    "status": "ok",
    "basis": "gross_total_return",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "basis_source": {
     "provider": "TASE",
     "document": "TASE index methodology \u2014 Tel Bond-60 index page, Index Calculation Method",
@@ -559,7 +559,7 @@
      "source": "TASE last rate",
      "what": "close",
      "from": "2026-12-09",
-     "to": "2026-12-11"
+     "to": "2026-12-12"
     }
    ],
    "sponsor": {
