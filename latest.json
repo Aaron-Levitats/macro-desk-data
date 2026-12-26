@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T12:03:17Z",
+ "generated_at": "2026-12-26T02:45:14Z",
  "key_figures": [
   {
    "id": "IL_CORP_SPREAD",
@@ -105,7 +105,7 @@
      "target_hi": 4.25,
      "target_kind": "target range",
      "next_decision": "2027-01-27",
-     "next_decision_days": 33,
+     "next_decision_days": 32,
      "next_decision_note": null
     },
     {
@@ -906,7 +906,7 @@
      "delta": "bp",
      "policy": true,
      "next_decision": "2027-01-04",
-     "next_decision_days": 10,
+     "next_decision_days": 9,
      "next_decision_note": null
     },
     {
@@ -1142,10 +1142,10 @@
      "detail": "",
      "block": "",
      "status": "ok",
-     "value": 3.288,
+     "value": 3.344,
      "prev": 3.299,
-     "change": -0.011,
-     "pct": -0.33,
+     "change": 0.045,
+     "pct": 1.36,
      "asof": "2026-12-25",
      "history": [
       3.391,
@@ -1187,14 +1187,14 @@
       3.284,
       3.286,
       3.299,
-      3.288
+      3.344
      ],
-     "chg_1d": -0.011,
-     "pct_1d": -0.33,
-     "chg_mtd": 0.033,
-     "pct_mtd": 1.01,
-     "chg_ytd": -0.468,
-     "pct_ytd": -12.46,
+     "chg_1d": 0.045,
+     "pct_1d": 1.36,
+     "chg_mtd": 0.089,
+     "pct_mtd": 2.73,
+     "chg_ytd": -0.412,
+     "pct_ytd": -10.97,
      "hist_from": "2026-11-02",
      "hist_to": "2026-12-25",
      "delta": "bp"
@@ -1214,10 +1214,10 @@
      "detail": "",
      "block": "",
      "status": "ok",
-     "value": 4.117,
+     "value": 4.114,
      "prev": 4.11,
-     "change": 0.007,
-     "pct": 0.17,
+     "change": 0.004,
+     "pct": 0.1,
      "asof": "2026-12-25",
      "history": [
       4.159,
@@ -1259,14 +1259,14 @@
       4.088,
       4.093,
       4.11,
-      4.117
+      4.114
      ],
-     "chg_1d": 0.007,
-     "pct_1d": 0.17,
-     "chg_mtd": 0.079,
-     "pct_mtd": 1.96,
-     "chg_ytd": 0.203,
-     "pct_ytd": 5.19,
+     "chg_1d": 0.004,
+     "pct_1d": 0.1,
+     "chg_mtd": 0.076,
+     "pct_mtd": 1.88,
+     "chg_ytd": 0.2,
+     "pct_ytd": 5.11,
      "hist_from": "2026-11-02",
      "hist_to": "2026-12-25",
      "delta": "bp"
@@ -1286,10 +1286,10 @@
      "detail": "",
      "block": "",
      "status": "ok",
-     "value": 83.0,
+     "value": 77.0,
      "prev": 81.0,
-     "change": 2.0,
-     "pct": 2.22,
+     "change": -4.0,
+     "pct": -5.06,
      "asof": "2026-12-25",
      "history": [
       77.0,
@@ -1331,14 +1331,14 @@
       80.0,
       81.0,
       81.0,
-      83.0
+      77.0
      ],
-     "chg_1d": 2.0,
-     "pct_1d": 2.22,
-     "chg_mtd": 5.0,
-     "pct_mtd": 5.87,
-     "chg_ytd": 67.0,
-     "pct_ytd": 424.68,
+     "chg_1d": -4.0,
+     "pct_1d": -5.06,
+     "chg_mtd": -1.0,
+     "pct_mtd": -1.66,
+     "chg_ytd": 61.0,
+     "pct_ytd": 387.34,
      "hist_from": "2026-11-02",
      "hist_to": "2026-12-25",
      "delta": "bpraw",
@@ -4975,12 +4975,11 @@
      "block": "",
      "status": "ok",
      "value": 424.53,
-     "prev": 424.47,
-     "change": 0.06,
-     "pct": 0.01,
-     "asof": "2026-12-25",
+     "prev": 424.53,
+     "change": 0.0,
+     "pct": 0.0,
+     "asof": "2026-12-26",
      "history": [
-      427.95,
       427.5,
       426.48,
       426.38,
@@ -5019,16 +5018,17 @@
       423.5,
       423.86,
       424.47,
+      424.53,
       424.53
      ],
-     "chg_1d": 0.06,
-     "pct_1d": 0.01,
+     "chg_1d": 0.0,
+     "pct_1d": 0.0,
      "chg_mtd": -1.31,
      "pct_mtd": -0.31,
      "chg_ytd": 9.35,
      "pct_ytd": 2.25,
-     "hist_from": "2026-11-03",
-     "hist_to": "2026-12-25",
+     "hist_from": "2026-11-04",
+     "hist_to": "2026-12-26",
      "delta": "pct",
      "sources": [
       {
@@ -5044,7 +5044,7 @@
        "source": "TASE last rate",
        "what": "close",
        "from": "2026-12-09",
-       "to": "2026-12-25"
+       "to": "2026-12-26"
       }
      ],
      "coverage": {
@@ -5052,9 +5052,9 @@
       "official_through": "2026-12-08",
       "provisional_source": "TASE last rate",
       "provisional_from": "2026-12-09",
-      "provisional_days": 14
+      "provisional_days": 15
      },
-     "provisional_points": 14,
+     "provisional_points": 15,
      "footnote": "Tel Bond-60 CPI Linked: closing levels from TASE (market.tase.co.il); TASE last rate for the most recent days only."
     },
     {
@@ -5073,12 +5073,11 @@
      "block": "",
      "status": "ok",
      "value": 465.77,
-     "prev": 465.87,
-     "change": -0.1,
-     "pct": -0.02,
-     "asof": "2026-12-25",
+     "prev": 465.77,
+     "change": 0.0,
+     "pct": 0.0,
+     "asof": "2026-12-26",
      "history": [
-      462.04,
       463.32,
       463.34,
       463.59,
@@ -5117,16 +5116,17 @@
       465.45,
       465.72,
       465.87,
+      465.77,
       465.77
      ],
-     "chg_1d": -0.1,
-     "pct_1d": -0.02,
+     "chg_1d": 0.0,
+     "pct_1d": 0.0,
      "chg_mtd": 0.33,
      "pct_mtd": 0.07,
      "chg_ytd": 15.92,
      "pct_ytd": 3.54,
-     "hist_from": "2026-11-09",
-     "hist_to": "2026-12-25",
+     "hist_from": "2026-11-10",
+     "hist_to": "2026-12-26",
      "delta": "pct"
     },
     {
@@ -5145,12 +5145,11 @@
      "block": "",
      "status": "ok",
      "value": 533.78,
-     "prev": 533.83,
-     "change": -0.05,
-     "pct": -0.01,
-     "asof": "2026-12-25",
+     "prev": 533.78,
+     "change": 0.0,
+     "pct": 0.0,
+     "asof": "2026-12-26",
      "history": [
-      531.32,
       533.21,
       531.93,
       531.57,
@@ -5189,16 +5188,17 @@
       534.56,
       534.54,
       533.83,
+      533.78,
       533.78
      ],
-     "chg_1d": -0.05,
-     "pct_1d": -0.01,
+     "chg_1d": 0.0,
+     "pct_1d": 0.0,
      "chg_mtd": -1.11,
      "pct_mtd": -0.21,
      "chg_ytd": 14.78,
      "pct_ytd": 2.85,
-     "hist_from": "2026-11-09",
-     "hist_to": "2026-12-25",
+     "hist_from": "2026-11-10",
+     "hist_to": "2026-12-26",
      "delta": "pct"
     }
    ]
@@ -5609,10 +5609,10 @@
      "detail": "",
      "block": "",
      "status": "ok",
-     "value": 4141.21,
+     "value": 4138.52,
      "prev": 4165.76,
-     "change": -24.55,
-     "pct": -0.59,
+     "change": -27.24,
+     "pct": -0.65,
      "asof": "2026-12-25",
      "history": [
       3923.43,
@@ -5654,14 +5654,14 @@
       4126.45,
       4130.54,
       4165.76,
-      4141.21
+      4138.52
      ],
-     "chg_1d": -24.55,
-     "pct_1d": -0.59,
-     "chg_mtd": 232.79,
-     "pct_mtd": 5.96,
-     "chg_ytd": 477.67,
-     "pct_ytd": 13.04,
+     "chg_1d": -27.24,
+     "pct_1d": -0.65,
+     "chg_mtd": 230.1,
+     "pct_mtd": 5.89,
+     "chg_ytd": 474.98,
+     "pct_ytd": 12.97,
      "hist_from": "2026-11-02",
      "hist_to": "2026-12-25",
      "delta": "pct",
@@ -5707,10 +5707,10 @@
      "detail": "",
      "block": "",
      "status": "ok",
-     "value": 4232.84,
+     "value": 4232.38,
      "prev": 4267.71,
-     "change": -34.87,
-     "pct": -0.82,
+     "change": -35.33,
+     "pct": -0.83,
      "asof": "2026-12-25",
      "history": [
       4037.36,
@@ -5752,14 +5752,14 @@
       4231.52,
       4228.27,
       4267.71,
-      4232.84
+      4232.38
      ],
-     "chg_1d": -34.87,
-     "pct_1d": -0.82,
-     "chg_mtd": 256.2,
-     "pct_mtd": 6.44,
-     "chg_ytd": 613.97,
-     "pct_ytd": 16.97,
+     "chg_1d": -35.33,
+     "pct_1d": -0.83,
+     "chg_mtd": 255.74,
+     "pct_mtd": 6.43,
+     "chg_ytd": 613.51,
+     "pct_ytd": 16.95,
      "hist_from": "2026-11-02",
      "hist_to": "2026-12-25",
      "delta": "pct"
@@ -5779,10 +5779,10 @@
      "detail": "",
      "block": "",
      "status": "ok",
-     "value": 3834.71,
+     "value": 3826.47,
      "prev": 3831.23,
-     "change": 3.48,
-     "pct": 0.09,
+     "change": -4.76,
+     "pct": -0.12,
      "asof": "2026-12-25",
      "history": [
       3586.88,
@@ -5824,14 +5824,14 @@
       3784.92,
       3814.05,
       3831.23,
-      3834.71
+      3826.47
      ],
-     "chg_1d": 3.48,
-     "pct_1d": 0.09,
-     "chg_mtd": 123.15,
-     "pct_mtd": 3.32,
-     "chg_ytd": 20.88,
-     "pct_ytd": 0.55,
+     "chg_1d": -4.76,
+     "pct_1d": -0.12,
+     "chg_mtd": 114.91,
+     "pct_mtd": 3.1,
+     "chg_ytd": 12.64,
+     "pct_ytd": 0.33,
      "hist_from": "2026-11-02",
      "hist_to": "2026-12-25",
      "delta": "pct"
@@ -6401,7 +6401,7 @@
        "y": 5.41
       }
      ],
-     "asof": "2026-12-25",
+     "asof": "2026-12-26",
      "status": "ok",
      "note": "FRED constant-maturity Treasuries"
     },
@@ -6448,7 +6448,7 @@
        "y": 4.549
       }
      ],
-     "asof": "2026-12-25",
+     "asof": "2026-12-26",
      "status": "ok",
      "maxtenor": "15Y",
      "note": "BoI nominal zero-coupon (1Y-15Y); 1M/3M = daily Makam T-bill"
